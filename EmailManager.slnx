@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/EmailManager.Api/EmailManager.Api.csproj" />
+    <Project Path="src/EmailManager.Core/EmailManager.Core.csproj" />
+    <Project Path="src/EmailManager.Infrastructure/EmailManager.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/EmailManager.Tests/EmailManager.Tests.csproj" />
+  </Folder>
+</Solution>
